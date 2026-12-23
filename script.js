@@ -22,3 +22,7 @@ button.addEventListener("click", () => {
     send.hidden = false;
   }, fail, { enableHighAccuracy: true, timeout: 15000 });
 });
+
+// Stop the moving road while it is scrolled out of view, to save phone battery
+const scene = document.querySelector(".scene");
+new IntersectionObserver(([entry]) => scene.classList.toggle("paused", !entry.isIntersecting)).observe(scene);

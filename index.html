@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wdth,wght@62.5..100,400..900&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <!-- PLACEHOLDERS TO REPLACE: every class="todo" text, and the number 37400000000 / username USERNAME in links here and in script.js -->
@@ -30,37 +30,195 @@
     </div>
   </div>
 
-  <div class="road">
-    <svg class="truck" viewBox="0 0 760 270" role="img" aria-label="Էվակուատորը տեղափոխում է մեքենա">
-      <!-- carried car -->
-      <g>
-        <path d="M62 146c0-22 10-31 34-35l42-7 44-37c8-7 16-9 27-9h82c13 0 22 4 31 13l34 34 46 9c20 4 28 14 28 32v12H62z" fill="#e9eef5"/>
-        <path d="M160 104l33-28c5-4 10-6 17-6h30v34zM252 70h36c9 0 15 3 21 9l25 25h-82z" fill="#0b2a55"/>
-        <path d="M62 128h20v12H62z" fill="#d63a2f"/>
-        <path d="M408 124h20c2 4 2 8 2 12h-22z" fill="#ffd36b"/>
-        <path d="M246 112v40M258 116h18" stroke="#a9b7ca" stroke-width="4" stroke-linecap="round"/>
-        <g fill="#15191f"><circle cx="130" cy="156" r="28"/><circle cx="362" cy="156" r="28"/></g>
-        <g fill="#b8c4d4"><circle cx="130" cy="156" r="13"/><circle cx="362" cy="156" r="13"/></g>
+  <div class="scene">
+    <!-- Ararat, foothills, poplars -->
+    <svg class="land" viewBox="0 0 1600 500" aria-hidden="true">
+      <defs>
+        <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#3a6db3"/><stop offset=".55" stop-color="#6b94c9"/><stop offset="1" stop-color="#dcc9bd"/>
+        </linearGradient>
+        <linearGradient id="rock2" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#5583c0"/><stop offset=".6" stop-color="#8fabd0"/><stop offset="1" stop-color="#e2cdbd"/>
+        </linearGradient>
+      </defs>
+      <g transform="translate(95 75) scale(.85)">
+      <clipPath id="sisClip"><use href="#sis"/></clipPath>
+      <path id="sis" fill="url(#rock2)" d="M250 500c130-32 205-90 258-155 20-25 37-43 56-45 18 2 34 20 54 46 50 66 122 120 262 154z"/>
+      <g clip-path="url(#sisClip)">
+        <path fill="#3a6db3" opacity=".2" d="M564 295l8 38-10 40 22 50-6 80h340z"/>
+        <path fill="#f3f7ff" d="M480 290h170v66l-22 4-14-16-10 20-14-28-12 40-16-44-14 34-12-22-18 24-40 4z"/>
+        <path fill="#a9c0e0" opacity=".7" d="M564 290h90v66l-26 4-14-16-10 20-14-28-12 40-10-30z"/>
       </g>
-      <!-- winch cable -->
-      <path d="M430 148L488 160" stroke="#15191f" stroke-width="4"/>
-      <!-- platform and frame -->
-      <path d="M22 184h482v18H34z" fill="#ffb000"/>
-      <path d="M484 120h16v66h-16z" fill="#ffb000"/>
-      <path d="M60 202h640v18H60z" fill="#15191f"/>
-      <path d="M22 184h12v18z" fill="#d63a2f"/>
-      <!-- cab -->
-      <path d="M516 216V78c0-10 6-16 16-16h102c12 0 19 5 24 15l28 57 32 10c12 4 18 11 18 24v48z" fill="#ffb000"/>
-      <path d="M584 82h44c6 0 10 2 13 8l22 46h-79z" fill="#0b2a55"/>
-      <path d="M574 82v128M590 152h22" stroke="#c98500" stroke-width="4" stroke-linecap="round"/>
-      <path d="M710 164h26v20h-26z" fill="#fff3cf"/>
-      <path d="M684 204h58v16h-58z" fill="#15191f"/>
-      <!-- beacon -->
-      <path d="M548 54h48v8h-48z" fill="#15191f"/>
-      <path class="beacon" d="M554 54V42c0-6 4-10 10-10h16c6 0 10 4 10 10v12z" fill="#ff7a1a"/>
-      <!-- wheels -->
-      <g fill="#15191f"><circle cx="130" cy="230" r="36"/><circle cx="214" cy="230" r="36"/><circle cx="640" cy="230" r="36"/></g>
-      <g fill="#b8c4d4"><circle cx="130" cy="230" r="17"/><circle cx="214" cy="230" r="17"/><circle cx="640" cy="230" r="17"/></g>
+      </g>
+      <g transform="translate(90 0)">
+      <clipPath id="masisClip"><use href="#masis"/></clipPath>
+      <path id="masis" fill="url(#rock)" d="M520 500c170-38 280-100 370-180 60-58 110-115 160-155 28-23 50-35 78-37 22-2 38 6 56 18 16 10 30 14 48 26 58 42 108 108 178 166 70 58 150 98 290 128v34z"/>
+      <g clip-path="url(#masisClip)">
+        <path fill="#1f4f96" opacity=".2" d="M1128 120l14 42-14 32 26 44 6 74 40 60-8 60 40 80h500V120z"/>
+        <path fill="#f6f9ff" d="M880 100h500v145l-82-5-18 20-20-28-20 54-22-46-18 22-20-30-16 84-28-64-18 26-20-34-26 58-22-50-20 24-24-26-28 44-26-20-52 36z"/>
+        <path fill="#9fbbe0" opacity=".7" d="M1128 100h252v145l-82-5-18 20-20-28-20 54-22-46-18 22-20-30-16 84-10-78-24-44 14-32z"/>
+        <path fill="#c3d5ee" opacity=".8" d="M1050 168l16 30-10 34 14 30-24-10-22 24 8-50z"/>
+      </g>
+      </g>
+    </svg>
+
+    <!-- Looping strips: each holds the same 1600-wide tile twice and slides by one tile -->
+    <svg class="strip far" viewBox="0 0 3200 500" aria-hidden="true">
+      <defs>
+        <linearGradient id="hillA" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#4f78ab"/><stop offset="1" stop-color="#7f97b8"/>
+        </linearGradient>
+        <linearGradient id="hillB" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#23508c"/><stop offset="1" stop-color="#1b3f73"/>
+        </linearGradient>
+      </defs>
+      <path id="farTile" fill="url(#hillA)" stroke="url(#hillA)" stroke-width="2" d="M0 420C130 385 260 385 400 415S660 440 800 412 1080 378 1220 408 1470 455 1600 420V500H0z"/>
+      <use href="#farTile" x="1600"/>
+    </svg>
+    <svg class="strip mid" viewBox="0 0 3200 500" aria-hidden="true">
+      <g id="midTile">
+        <path fill="url(#hillB)" stroke="url(#hillB)" stroke-width="2" d="M0 466C170 440 330 445 520 462S880 488 1060 464 1430 492 1600 466V500H0z"/>
+        <g fill="#1a4075">
+          <path id="pop" d="M0 0v-9c-9-10-8-44 1-64 9 20 11 54 2 64v9z"/>
+          <use href="#pop" x="150" y="462"/><use href="#pop" x="167" y="460"/><use href="#pop" x="185" y="463"/><use href="#pop" x="203" y="461"/><use href="#pop" x="420" y="466"/><use href="#pop" x="436" y="468"/><use href="#pop" x="700" y="482"/><use href="#pop" x="716" y="484"/><use href="#pop" x="733" y="482"/><use href="#pop" x="751" y="483"/><use href="#pop" x="768" y="481"/><use href="#pop" x="1010" y="474"/><use href="#pop" x="1180" y="472"/><use href="#pop" x="1197" y="474"/><use href="#pop" x="1215" y="473"/><use href="#pop" x="1440" y="484"/><use href="#pop" x="1457" y="483"/>
+        </g>
+      </g>
+      <use href="#midTile" x="1600"/>
+    </svg>
+    <svg class="strip near" viewBox="0 0 3200 500" aria-hidden="true">
+      <defs>
+        <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#123a50"/><stop offset="1" stop-color="#2a6470"/></linearGradient>
+        <g id="tall"><path fill="#0f2d44" d="M-3 0h7v-24h-7z"/><path fill="url(#leaf)" d="M0-14c-17-18-16-84 1-124 17 40 19 106 1 124z"/></g>
+        <g id="round"><path fill="#0f2d44" d="M-4 0h8l-1-40h-6z"/><path fill="url(#leaf)" d="M-4-26c-20 4-36-8-33-24 2-10 8-14 14-15 0-17 12-27 26-26 13 1 21 10 22 21 11 2 18 12 16 24-3 15-18 23-45 20z"/></g>
+        <g id="bush"><path fill="url(#leaf)" d="M-46 2c-2-14 8-24 20-22 4-13 22-17 32-6 14-5 25 2 27 13 9 1 14 7 13 15z"/></g>
+      </defs>
+      <g id="nearTile">
+        <use href="#tall" x="96" y="492"/><use href="#tall" transform="translate(136 492) scale(.86)"/><use href="#tall" transform="translate(174 492) scale(1.06)"/>
+        <use href="#bush" x="310" y="490"/>
+        <use href="#round" x="468" y="492"/><use href="#round" transform="translate(556 492) scale(-.78 .78)"/>
+        <use href="#tall" transform="translate(742 492) scale(.92)"/><use href="#tall" transform="translate(780 492) scale(1.1)"/><use href="#tall" x="822" y="492"/><use href="#tall" transform="translate(860 492) scale(.84)"/>
+        <use href="#bush" transform="translate(985 490) scale(-1.1 1.1)"/>
+        <use href="#round" transform="translate(1120 492) scale(1.12)"/>
+        <use href="#bush" transform="translate(1235 490) scale(.8)"/>
+        <use href="#tall" transform="translate(1370 492) scale(1.04)"/><use href="#tall" transform="translate(1410 492) scale(.9)"/>
+        <use href="#round" transform="translate(1515 492) scale(.9)"/>
+        <path fill="#123150" d="M0 482h1601v18H0z"/>
+      </g>
+      <use href="#nearTile" x="1600"/>
+    </svg>
+
+    <div class="rail" aria-hidden="true"></div>
+    <div class="road" aria-hidden="true"></div>
+
+    <svg class="truck" viewBox="0 0 1000 420" role="img" aria-label="Էվակուատորը տեղափոխում է մեքենա">
+      <defs>
+        <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#ffc643"/><stop offset=".5" stop-color="#ffb000"/><stop offset="1" stop-color="#ee9200"/>
+        </linearGradient>
+        <linearGradient id="paint" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#e65a4a"/><stop offset=".45" stop-color="#cf3a2d"/><stop offset="1" stop-color="#96231b"/>
+        </linearGradient>
+        <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#5c86b8"/><stop offset=".5" stop-color="#1d3f70"/><stop offset="1" stop-color="#0b2347"/>
+        </linearGradient>
+        <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f2f6fb"/><stop offset="1" stop-color="#a9b7c8"/>
+        </linearGradient>
+        <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#fff1c2" stop-opacity=".5"/><stop offset="1" stop-color="#fff1c2" stop-opacity="0"/>
+        </linearGradient>
+        <radialGradient id="glow">
+          <stop offset="0" stop-color="#ffb73d" stop-opacity=".9"/><stop offset=".4" stop-color="#ff9a1f" stop-opacity=".35"/><stop offset="1" stop-color="#ff9a1f" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="shade">
+          <stop offset="0" stop-color="#0c0f14" stop-opacity=".75"/><stop offset=".7" stop-color="#0c0f14" stop-opacity=".45"/><stop offset="1" stop-color="#0c0f14" stop-opacity="0"/>
+        </radialGradient>
+        <g id="wheel">
+          <circle r="45" fill="#14181f"/><circle r="38" fill="none" stroke="#2c333d" stroke-width="2"/>
+          <circle r="28" fill="#8896a8"/><circle r="25" fill="#dbe3ec"/>
+          <g fill="#4a5668">
+            <circle cy="-17" r="4"/><circle cx="14.7" cy="-8.5" r="4"/><circle cx="14.7" cy="8.5" r="4"/><circle cy="17" r="4"/><circle cx="-14.7" cy="8.5" r="4"/><circle cx="-14.7" cy="-8.5" r="4"/>
+          </g>
+          <circle r="9" fill="#8896a8"/><circle r="5" fill="#dbe3ec"/>
+        </g>
+        <g id="alloy">
+          <circle r="37" fill="#14181f"/><circle r="27" fill="#5b6778"/>
+          <g stroke="#e3e9f0" stroke-width="7" stroke-linecap="round">
+            <path d="M0 0V-23M0 0L21.9-7.1M0 0L13.5 18.6M0 0L-13.5 18.6M0 0L-21.9-7.1"/>
+          </g>
+          <circle r="26" fill="none" stroke="#e3e9f0" stroke-width="3"/><circle r="6" fill="#8896a8"/>
+        </g>
+      </defs>
+
+      <ellipse cx="490" cy="400" rx="500" ry="16" fill="url(#shade)"/>
+      <path class="lamp" d="M938 288L1500 330V404L938 306z" fill="url(#beam)"/>
+
+      <g class="body">
+        <!-- chassis -->
+        <path fill="#1b2028" d="M58 302h850v26H58z"/>
+        <path fill="#1b2028" d="M728 176h26v150h-26z"/>
+        <path fill="none" stroke="#1b2028" stroke-width="7" d="M158 352a57 57 0 0 1 114 0"/>
+        <path fill="#1b2028" d="M150 326h9v44h-9z"/>
+        <!-- skirt panel -->
+        <rect x="292" y="314" width="450" height="56" rx="5" fill="url(#amber)"/>
+        <path fill="#0b2a55" d="M292 361h450v4a5 5 0 0 1-5 5H297a5 5 0 0 1-5-5z"/>
+        <text x="517" y="351" text-anchor="middle" class="livery">ԷՎԱԿՈՒԱՏՈՐ</text>
+        <!-- deck -->
+        <path fill="url(#steel)" d="M44 285h692v19H44L14 312v-9z"/>
+        <path fill="#8a98aa" d="M44 301h692v5H44z"/>
+        <g fill="#d8392c"><path d="M60 290h34v7H60zM128 290h34v7h-34zM196 290h34v7h-34zM264 290h34v7h-34zM332 290h34v7h-34zM400 290h34v7h-34zM468 290h34v7h-34zM536 290h34v7h-34zM604 290h34v7h-34zM672 290h34v7h-34z"/></g>
+        <!-- tail lamps -->
+        <rect x="58" y="312" width="44" height="14" rx="3" fill="#d8392c"/><rect x="58" y="312" width="13" height="14" rx="3" fill="#ffb347"/>
+        <!-- headboard and winch -->
+        <path fill="none" stroke="url(#steel)" stroke-width="9" stroke-linejoin="round" d="M718 285V188h12v97"/>
+        <path stroke="#e2e9f1" stroke-width="6" stroke-linecap="round" d="M690 285l26-58"/>
+        <circle cx="684" cy="268" r="15" fill="#3a4350"/><circle cx="684" cy="268" r="6" fill="#a9b7c8"/>
+        <path stroke="#14181f" stroke-width="3" d="M612 252l64 7"/>
+
+        <!-- carried car -->
+        <g>
+          <ellipse cx="370" cy="284" rx="250" ry="5" fill="#0c0f14" opacity=".35"/>
+          <path fill="#14181f" d="M165 218h410v44H165z"/>
+          <path fill="url(#paint)" d="M136 262c-12-2-17-12-18-28-1-14 0-25 4-33 4-9 10-14 20-16l54-9c36-28 68-49 126-53 52-3 90 6 126 28l42 26c48 4 88 11 112 24 15 9 18 24 17 42-1 14-6 19-17 19h-35.700a44 44 0 0 0-84.600 0H257.300a44 44 0 0 0-84.600 0z"/>
+          <path fill="url(#glass)" d="M213 179c33-26 58-42 107-46 45-3 79 6 113 27l24 19z"/>
+          <path fill="#fff" opacity=".16" d="M262 179l40-44 22-2-42 46zM368 179l26-38 14 6-22 32z"/>
+          <path fill="#b93026" d="M331 130h10l4 51h-10z"/>
+          <path fill="none" stroke="#f08a7c" stroke-width="3" stroke-linecap="round" opacity=".8" d="M140 203c120-12 320-14 440-1"/>
+          <path fill="none" stroke="#7d1b14" stroke-width="2.500" stroke-linecap="round" d="M340 181c4 26 4 48 0 70M219 181c6 12 14 18 28 26M458 181c8 18 8 34 4 50M258 254h222"/>
+          <path stroke="#f6b0a6" stroke-width="4" stroke-linecap="round" d="M302 211h20M424 211h20"/>
+          <path fill="#cf3a2d" stroke="#7d1b14" stroke-width="1.500" d="M438 180c0-10 5-14 14-14s13 5 13 14z"/>
+          <path fill="#ff6a55" d="M121 203c4-10 10-14 22-15l14 1c0 10-6 17-18 19l-19 2z"/>
+          <path fill="#fff6da" d="M560 200c18 2 34 6 44 14 4 4 5 8 5 12-22-2-40-8-49-26z"/>
+          <path fill="#7d1b14" d="M584 246h33c-1 8-3 12-8 14h-22z"/>
+        </g>
+        <g transform="translate(215 248)"><use href="#alloy"/></g>
+        <g transform="translate(522 248)"><use href="#alloy"/></g>
+        <!-- wheel straps -->
+        <g fill="none" stroke="#ffd34d" stroke-width="6" stroke-linejoin="round"><path d="M176 286l14-60 25-17 25 17 14 60M483 286l14-60 25-17 25 17 14 60"/></g>
+
+        <!-- cab -->
+        <path fill="url(#amber)" d="M752 352V146c0-14 7-20 20-20h108c17 0 26 7 31 22l25 76c5 14 7 26 7 42v74c0 8-5 12-12 12h-21a55 55 0 0 0-110 0z"/>
+        <path fill="#fff" opacity=".28" d="M772 126h108c12 0 20 4 25 11H757c2-8 7-11 15-11z"/>
+        <path fill="#0b2a55" d="M752 268h191v14H752z"/>
+        <path fill="url(#glass)" d="M786 152h84c8 0 13 4 15 11l19 61H786z"/>
+        <path fill="#fff" opacity=".18" d="M806 224l34-72h18l-34 72z"/>
+        <path fill="#12305c" d="M894 146c8 0 12 3 14 10l22 68h-11z"/>
+        <path fill="none" stroke="#b86f00" stroke-width="2.500" stroke-linecap="round" d="M776 146v196M915 232c2 28-2 48-10 62"/>
+        <path stroke="#1b2028" stroke-width="6" stroke-linecap="round" d="M790 248h26"/>
+        <path fill="#1b2028" d="M912 150h16v5h-16z"/><rect x="924" y="146" width="15" height="46" rx="5" fill="#1b2028"/>
+        <path fill="none" stroke="#1b2028" stroke-width="8" d="M799 353a56 56 0 0 1 112 0"/>
+        <path fill="#2a313c" d="M905 318h42c3 0 5 2 5 5v25c0 6-3 9-9 9h-31z"/>
+        <path fill="#fff6da" d="M914 288h29v20h-19c-6 0-10-6-10-20z"/><path fill="#ff8a1f" d="M905 288h9c0 10 2 16 6 20h-9c-4-5-6-11-6-20z"/>
+        <!-- light bar -->
+        <ellipse class="halo" cx="826" cy="106" rx="150" ry="90" fill="url(#glow)"/>
+        <rect x="776" y="117" width="100" height="9" rx="3" fill="#1b2028"/>
+        <path fill="#e8760a" d="M780 117v-9c0-7 4-11 11-11h70c7 0 11 4 11 11v9z"/>
+        <path class="flash a" fill="#ffd98a" d="M780 117v-9c0-7 4-11 11-11h23v20z"/>
+        <path class="flash b" fill="#ffd98a" d="M838 97h23c7 0 11 4 11 11v9h-34z"/>
+      </g>
+
+      <g transform="translate(215 355)"><g class="spin"><use href="#wheel"/></g></g>
+      <g transform="translate(855 355)"><g class="spin"><use href="#wheel"/></g></g>
     </svg>
   </div>
 </header>
@@ -105,6 +263,6 @@
 </footer>
 
 <a class="callbar" href="tel:+37400000000">Զանգահարել</a>
-<script src="script.js"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
