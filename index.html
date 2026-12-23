@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Էվակուատոր</title>
+<meta name="description" content="Էվակուատորի ծառայություն։ Զանգեք և ասեք՝ որտեղ եք։">
+<meta name="theme-color" content="#0b4ea2">
+<meta name="robots" content="noindex"> <!-- draft: remove at launch -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wdth,wght@62.5..100,400..900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- PLACEHOLDERS TO REPLACE: every class="todo" text, and the number 37400000000 / username USERNAME in links here and in script.js -->
+
+<header class="hero">
+  <div class="wrap">
+    <p class="name"><span class="todo">[Անվանումը]</span></p>
+    <h1>Մեքենան չի՞ գնում։<br>Կգանք, կտանենք։</h1>
+    <p class="lead">Զանգեք և ասեք՝ որտեղ եք։ Էվակուատորը կգա ձեր մեքենայի հետևից։</p>
+    <div class="actions">
+      <a class="call" href="tel:+37400000000">Զանգահարել <span class="todo">+374 XX XXX XXX</span></a>
+      <ul class="chats">
+        <li><a href="https://wa.me/37400000000">WhatsApp</a></li>
+        <li><a href="https://t.me/USERNAME">Telegram</a></li>
+        <li><a href="viber://chat?number=%2B37400000000">Viber</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="road">
+    <svg class="truck" viewBox="0 0 760 270" role="img" aria-label="Էվակուատորը տեղափոխում է մեքենա">
+      <!-- carried car -->
+      <g>
+        <path d="M62 146c0-22 10-31 34-35l42-7 44-37c8-7 16-9 27-9h82c13 0 22 4 31 13l34 34 46 9c20 4 28 14 28 32v12H62z" fill="#e9eef5"/>
+        <path d="M160 104l33-28c5-4 10-6 17-6h30v34zM252 70h36c9 0 15 3 21 9l25 25h-82z" fill="#0b2a55"/>
+        <path d="M62 128h20v12H62z" fill="#d63a2f"/>
+        <path d="M408 124h20c2 4 2 8 2 12h-22z" fill="#ffd36b"/>
+        <path d="M246 112v40M258 116h18" stroke="#a9b7ca" stroke-width="4" stroke-linecap="round"/>
+        <g fill="#15191f"><circle cx="130" cy="156" r="28"/><circle cx="362" cy="156" r="28"/></g>
+        <g fill="#b8c4d4"><circle cx="130" cy="156" r="13"/><circle cx="362" cy="156" r="13"/></g>
+      </g>
+      <!-- winch cable -->
+      <path d="M430 148L488 160" stroke="#15191f" stroke-width="4"/>
+      <!-- platform and frame -->
+      <path d="M22 184h482v18H34z" fill="#ffb000"/>
+      <path d="M484 120h16v66h-16z" fill="#ffb000"/>
+      <path d="M60 202h640v18H60z" fill="#15191f"/>
+      <path d="M22 184h12v18z" fill="#d63a2f"/>
+      <!-- cab -->
+      <path d="M516 216V78c0-10 6-16 16-16h102c12 0 19 5 24 15l28 57 32 10c12 4 18 11 18 24v48z" fill="#ffb000"/>
+      <path d="M584 82h44c6 0 10 2 13 8l22 46h-79z" fill="#0b2a55"/>
+      <path d="M574 82v128M590 152h22" stroke="#c98500" stroke-width="4" stroke-linecap="round"/>
+      <path d="M710 164h26v20h-26z" fill="#fff3cf"/>
+      <path d="M684 204h58v16h-58z" fill="#15191f"/>
+      <!-- beacon -->
+      <path d="M548 54h48v8h-48z" fill="#15191f"/>
+      <path class="beacon" d="M554 54V42c0-6 4-10 10-10h16c6 0 10 4 10 10v12z" fill="#ff7a1a"/>
+      <!-- wheels -->
+      <g fill="#15191f"><circle cx="130" cy="230" r="36"/><circle cx="214" cy="230" r="36"/><circle cx="640" cy="230" r="36"/></g>
+      <g fill="#b8c4d4"><circle cx="130" cy="230" r="17"/><circle cx="214" cy="230" r="17"/><circle cx="640" cy="230" r="17"/></g>
+    </svg>
+  </div>
+</header>
+
+<main>
+  <section class="wrap split">
+    <div>
+      <h2>Ուղարկեք ձեր տեղը</h2>
+      <p>Եթե դժվար է բացատրել, թե որտեղ եք, ուղարկեք քարտեզի հղումը WhatsApp-ով։</p>
+    </div>
+    <div class="locate">
+      <button id="locate" type="button">Գտնել իմ տեղը</button>
+      <p id="locate-status" role="status"></p>
+      <a id="locate-send" hidden>Ուղարկել WhatsApp-ով</a>
+    </div>
+  </section>
+
+  <section class="ask">
+    <div class="wrap">
+      <h2>Զանգելիս ասեք</h2>
+      <dl>
+        <div><dt>Որտեղ եք</dt><dd>Հասցեն, մոտակա շենքը կամ ճանապարհի կիլոմետրը։</dd></div>
+        <div><dt>Ինչ մեքենա է</dt><dd>Մակնիշը և մոդելը։</dd></div>
+        <div><dt>Ինչ է պատահել</dt><dd>Պտտվո՞ւմ են անիվները, աշխատո՞ւմ է ղեկը։</dd></div>
+        <div><dt>Ուր տանել</dt><dd>Ավտոսպասարկում, տուն կամ այլ հասցե։</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="wrap facts">
+    <div><h2>Որտեղ ենք աշխատում</h2><p><span class="todo">[Քաղաքը կամ մարզերը]</span></p></div>
+    <div><h2>Երբ</h2><p><span class="todo">[Աշխատանքային ժամերը]</span></p></div>
+    <div><h2>Գինը</h2><p>Գինն իմացեք զանգելիս։</p></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><span class="todo">[Անվանումը]</span></p>
+    <a href="tel:+37400000000"><span class="todo">+374 XX XXX XXX</span></a>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+37400000000">Զանգահարել</a>
+<script src="script.js"></script>
+</body>
+</html>
